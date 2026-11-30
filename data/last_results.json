@@ -213,7 +213,7 @@
       "discount"
     ],
     "error": null,
-    "changed": true,
+    "changed": false,
     "category": "FEMMES"
   },
   {
@@ -529,7 +529,6 @@
     "final_url": "https://www.zeta-shoes.com/fr-us",
     "has_promo": true,
     "found": [
-      "-60 %",
       "-60%",
       "promo",
       "promotion",
@@ -537,7 +536,7 @@
       "réduction"
     ],
     "error": null,
-    "changed": false,
+    "changed": true,
     "category": "CHAUSSURES"
   },
   {
@@ -547,6 +546,7 @@
     "final_url": "https://alohas.com/en-us",
     "has_promo": true,
     "found": [
+      "50%",
       "discount",
       "discounts",
       "promo",
@@ -555,7 +555,7 @@
       "sale"
     ],
     "error": null,
-    "changed": false,
+    "changed": true,
     "category": "CHAUSSURES"
   },
   {
@@ -565,12 +565,10 @@
     "final_url": "https://caval.fr/",
     "has_promo": true,
     "found": [
-      "deal",
-      "promo",
-      "remise"
+      "deal"
     ],
     "error": null,
-    "changed": false,
+    "changed": true,
     "category": "CHAUSSURES"
   },
   {
