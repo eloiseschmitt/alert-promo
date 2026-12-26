@@ -22,10 +22,12 @@
     "found": [
       "promo",
       "promotion",
-      "réduction"
+      "réduction",
+      "sale",
+      "sales"
     ],
     "error": null,
-    "changed": false,
+    "changed": true,
     "category": "FEMMES"
   },
   {
@@ -281,10 +283,12 @@
       "deal",
       "promo",
       "promotion",
-      "réduction"
+      "réduction",
+      "sale",
+      "sales"
     ],
     "error": null,
-    "changed": false,
+    "changed": true,
     "category": "HOMMES"
   },
   {
@@ -316,10 +320,13 @@
     "final_url": "https://www.balibaris.com/",
     "has_promo": true,
     "found": [
+      "-50%",
+      "reductions",
+      "réduction",
       "soldes"
     ],
     "error": null,
-    "changed": false,
+    "changed": true,
     "category": "HOMMES"
   },
   {
@@ -540,10 +547,11 @@
       "promo",
       "promotion",
       "promotions",
-      "sale"
+      "sale",
+      "sales"
     ],
     "error": null,
-    "changed": false,
+    "changed": true,
     "category": "CHAUSSURES"
   },
   {
