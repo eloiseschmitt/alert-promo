@@ -24,10 +24,11 @@
       "promotion",
       "réduction",
       "sale",
-      "sales"
+      "sales",
+      "soldes"
     ],
     "error": null,
-    "changed": false,
+    "changed": true,
     "category": "FEMMES"
   },
   {
@@ -285,10 +286,11 @@
       "promotion",
       "réduction",
       "sale",
-      "sales"
+      "sales",
+      "soldes"
     ],
     "error": null,
-    "changed": false,
+    "changed": true,
     "category": "HOMMES"
   },
   {
